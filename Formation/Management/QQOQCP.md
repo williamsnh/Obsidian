@@ -51,5 +51,8 @@ Emotion
 Solution
 Conclusion
 
+Notes
+Verval, paraverbal; 
+
 
 
