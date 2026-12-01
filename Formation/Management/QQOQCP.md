@@ -1,12 +1,13 @@
 **==🟡QQOQCP dans les situations de négociations==**
-**Q(ui) :** Les personnes concernées : acteurs, cibles, responsables
-**Q(uoi) :** L’objet, l’action, le problème (objets négo)
+**Q(ui) :** Les personnes concernées : acteurs, cibles, responsables (Soi, MBTI, DISC)
+**Q(uoi) :** Les objets de négociation, l’action, le problème
 **O(u) :** Le lieu
-**Q(uand) :** Le calendrier, les délais, la fréquence
+**Q(uand) :** Le calendrier, les délais, la fréquence (la relance avant un entretien, arriver en avance, se mettre dans le personnage, stalker les personnes importantes)
 **C(omment) :** Les moyens, méthodes, étapes, ressources (feuille, carnet, stylo --> lors d'un entretien = la préparer à l'avance)
 --> première question à poser : 
 - passé/présent
-- futur
+puis
+- présent/futur
 - ressentie
 - perso : 
 	- S - Sécurité
@@ -16,8 +17,11 @@
 	- A - Argent
 	- S - Sympathique
 	- E - Environnement
-- objection :
-	- justifier (des faits) et/ou être sincère (ce que je pense)
+- objections :
+	- 1/ justifier (des faits) et/ou être sincère (ce que je pense réellement)
+	- 2/ justifier et/ou non sincère
+	- 3/ non justifié et sincère = peur
+	- 4/ non justifié et non sincère = strictement rien à faire --> argument fausse barbe (prendre à l'ironie, "j'ai pas compris?")
 **P(ourquoi) :** obtenir ce que l'on veut
 
 ==🟡**Matrice PADU**==
@@ -31,6 +35,8 @@ Prendre soin de soi, des autres et de son entreprise
 
 Empathie émotionnelle : comprendre les émotions
 Empathie cognitive : comprendre les actes
+
+
 
 
 

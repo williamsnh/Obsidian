@@ -1,0 +1,253 @@
+{
+  "main": {
+    "id": "805d40110da4790a",
+    "type": "split",
+    "children": [
+      {
+        "id": "a81a2587ff21c761",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3509bea8bee3c824",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Formation/Management/QQOQCP.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "QQOQCP"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "9f0f3cac187c260e",
+    "type": "split",
+    "children": [
+      {
+        "id": "f7b20bf44a621e8f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e784dfad1b74a34d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Rechercher"
+            }
+          },
+          {
+            "id": "b868e8da4f7ad2ae",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Signets"
+            }
+          },
+          {
+            "id": "af17d1696d3be18e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorateur de fichiers"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "10f8d37f61449fbd",
+    "type": "split",
+    "children": [
+      {
+        "id": "618efc74220913fc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "97f99ea3ff5fced2",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Sans titre.canvas",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Rétroliens"
+            }
+          },
+          {
+            "id": "ea80145b5cb32400",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Sans titre.canvas",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Liens sortants"
+            }
+          },
+          {
+            "id": "732e8d2742941514",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Mots-clés"
+            }
+          },
+          {
+            "id": "fa24ae9883f130a4",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Toutes les propriétés"
+            }
+          },
+          {
+            "id": "c04d809203c5eaca",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Sans titre.canvas",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Plan"
+            }
+          },
+          {
+            "id": "1eeeb09defef491b",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Ouvrir le sélecteur rapide": false,
+      "graph:Ouvrir la vue graphique": false,
+      "canvas:Créer un nouveau canvas": false,
+      "daily-notes:Ouvrir la note quotidienne": false,
+      "templates:Insérer le modèle": false,
+      "command-palette:Ouvrir la palette de commandes": false,
+      "bases:Créer une nouvelle base": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "3509bea8bee3c824",
+  "lastOpenFiles": [
+    "Sans titre.canvas",
+    "README.md",
+    "Formation/Internship/QUOD/TODO.md",
+    "Formation/Internship/QUOD/Planning.md",
+    "Formation/Internship/Others/Comparaison Bare Metal & Code Projet.md",
+    "Formation/Internship/Others/Bandit.md",
+    "Formation/Internship/Improvements/Amelioration NECTO.md",
+    "Formation/Internship/Code/spi_ethernet_enc28j60.c.md",
+    "Formation/Internship/Code/notes.md",
+    "Formation/Internship/Chats/Last Chat.md",
+    "Formation/Internship/Chats/Last Chat v3.md",
+    "Formation/Internship/Chats/Last Chat v2.md",
+    "Formation/Internship/Chats/Chat.md",
+    "Formation/Internship/Chats/Chat after W5500.md",
+    "Formation/Internship/Chats/Chat Presentation.md",
+    "Formation/Internship/Chats/Chat LAN9252.md",
+    "Formation/Internship/Chats/Chat DHCP.md",
+    "Formation/Internship/Chats/Chat 7.md",
+    "Formation/Internship/Chats/Chat 6.md",
+    "Formation/Internship/Chats/Chat 5.md",
+    "Formation/Internship/Chats/Chat 4.md",
+    "Formation/Internship/Chats/Chat 3.md",
+    "Formation/Internship/Chats/Chat 2.md",
+    "Formation/Internship/Chats/CHAT LAN9252 v2.md",
+    "Formation/Management/QQOQCP.md",
+    "Formation/Internship/QUOD",
+    "Formation/Internship/Others",
+    "Formation/Internship/Improvements",
+    "Formation/Internship/Code",
+    "Formation/Internship/Chats",
+    "Formation/Recherche scientifique.md",
+    "Formation/Management",
+    "Formation/Internship",
+    "Formation",
+    "Autres/img/Pasted image 20261101143228.png",
+    "Autres/img/Pasted image 20261101142752.png",
+    "Autres/img/Pasted image 20261101142544.png",
+    "Autres/img/Pasted image 20261101141223.png",
+    "Autres/img/Pasted image 20261101141017.png",
+    "Autres/img/Pasted image 20261101140834.png",
+    "Autres/img/Pasted image 20261101140309.png",
+    "Autres/img/Pasted image 20261101133942.png",
+    "Autres/img/Pasted image 20261101132927.png",
+    "Autres/img/Pasted image 20261018000207.png",
+    "Autres/img",
+    "Autres/Vacances"
+  ]
+}
