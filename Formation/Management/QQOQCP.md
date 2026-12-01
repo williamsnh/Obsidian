@@ -51,9 +51,9 @@ Emotion
 Solution
 Conclusion
 
-Notes
-Verbal : ton (sentiment), intonation (émotion),  
-Paraverbal
+**==🟡Notes==**
+Verbal : 
+Paraverbal : ton (sentiment), intonation (émotion)
 Non verbal
 
 
