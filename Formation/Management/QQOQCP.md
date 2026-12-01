@@ -43,11 +43,11 @@ Abandon :
 Humiliation : 
 Culpabilisation : 
 
-Loyer : 710€
+Loyer déc : 710€
 CAF : 373€
-Montant envoyé : 710€
+Montant envoyé ce moi: 710€
 
-Prochain loyer : 710 - (373x2) =
+Prochain loyer : 710 - (373x2) = 710 - 746 = -36€ (rien à e)
 
 
 
