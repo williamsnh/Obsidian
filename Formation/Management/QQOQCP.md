@@ -57,6 +57,7 @@ Cc (Copie Carbone): Perso possible
 Cci (Copie Carbone Invisible)
 
 Ex= Objet : Portes Ouvertes CPE xx/xx/xxxx Lieu 
+Bien cordialement 
 
 
 
