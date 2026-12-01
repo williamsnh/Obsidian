@@ -43,6 +43,9 @@ Abandon :
 Humiliation : 
 Culpabilisation : 
 
+Loyer : 710€
+CAF : 373€
+Montant envoyé : 710€
 
 
 
