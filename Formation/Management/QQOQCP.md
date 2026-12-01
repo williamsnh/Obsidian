@@ -58,8 +58,10 @@ Cci (Copie Carbone Invisible)
 
 Ex= Objet : Portes Ouvertes CPE xx/xx/xxxx Lieu 
 Toujours formule de politesse : Bonjour, 
+=> avec deux espaces entre Bonjour et la dernière phrase
 Bien cordialement = inutile
 Au lieu : Dans l'attente de [truc], je vous souhaite une agréable journée/semaine/fin d'année (en fonction du délai)
+NE JAMAIS METTRE CORDIALEMENT
 
 
 
