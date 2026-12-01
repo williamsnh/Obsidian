@@ -64,7 +64,6 @@ Au lieu : Dans l'attente de [truc], je vous souhaite une agréable journée/sema
 NE JAMAIS METTRE CORDIALEMENT
 
 
-
 **==🟡Notes==**
 Verbal (10%) : mots utilisés, valeurs ajoutées humaines
 Paraverbal (10%) : ton (sentiment), intonation (émotion)
