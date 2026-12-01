@@ -43,7 +43,7 @@ Abandon : ignorer, rejet, écarter
 Humiliation : 
 Culpabilisation : 
 
-Phrases à ressortir au lieu d'utiliser la violence : t'es fier ? 
+Phrases à ressortir au lieu d'utiliser la violence : t'es fier ? (lui faire voir sa bêtise)
 
 
 
