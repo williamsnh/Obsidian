@@ -38,7 +38,7 @@ Empathie émotionnelle : comprendre les émotions
 Empathie cognitive : comprendre les actes
 
 ==🟡**Les 4 types de violence de Charles Rojzman**== 
-Maltraitance : 
+Maltraitance : exploiter, frapper, tuer, menaces
 Abandon : 
 Humiliation : 
 Culpabilisation : 
