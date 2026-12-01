@@ -52,9 +52,9 @@ Solution
 Conclusion
 
 **==🟡Notes==**
-Verbal : mots utilisés
+Verbal (10%) : mots utilisés
 Paraverbal : ton (sentiment), intonation (émotion)
-Non verbal : représentant 80% en entreprise
+Non verbal ()
 
 
 
