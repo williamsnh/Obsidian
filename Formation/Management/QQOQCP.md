@@ -52,7 +52,9 @@ Solution
 Conclusion
 
 Notes
-Verval, paraverbal; 
+Verbal : ton (sentiment), intonation (émotion),  
+Paraverbal
+Non verbal
 
 
 
