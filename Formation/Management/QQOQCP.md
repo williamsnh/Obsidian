@@ -57,7 +57,9 @@ Cc (Copie Carbone): Perso possible
 Cci (Copie Carbone Invisible)
 
 Ex= Objet : Portes Ouvertes CPE xx/xx/xxxx Lieu 
-Bien cordialement 
+Toujours formule de politesse : Bonjour, 
+Bien cordialement = inutile
+Au lieu : Dans l'attente de [truc], je vous souhaite une agréable journée/semaine/f
 
 
 
