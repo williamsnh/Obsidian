@@ -52,9 +52,9 @@ Solution
 Conclusion
 
 **==🟡Notes==**
-Verbal (10%) : mots utilisés
+Verbal (10%) : mots utilisés, valeurs ajoutées humaines
 Paraverbal : ton (sentiment), intonation (émotion)
-Non verbal ()
+Non verbal (80%)
 
 
 
