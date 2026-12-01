@@ -45,7 +45,7 @@ Culpabilisation :
 
 Phrases à ressortir au lieu d'utiliser la violence : t'es fier ? (lui faire voir sa bêtise)
 
-**Méthode DESC de Marshall Rosenberg CNV**
+**==🟡Méthode DESC de Marshall Rosenberg CNV==**
 Description
 Emotion
 Solution
