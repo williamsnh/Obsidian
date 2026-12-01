@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Formation/Management/QQOQCP.md",
+                "file": "Bienvenue.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "QQOQCP"
+              "title": "Bienvenue"
             }
           }
         ]
@@ -203,10 +203,10 @@
   },
   "active": "3509bea8bee3c824",
   "lastOpenFiles": [
-    "Formation/Management/Exam.md",
-    "Formation/Management/QQOQCP.md",
-    "Sans titre.canvas",
     "README.md",
+    "Sans titre.canvas",
+    "Formation/Management/QQOQCP.md",
+    "Formation/Management/Exam.md",
     "Formation/Internship/QUOD/TODO.md",
     "Formation/Internship/QUOD/Planning.md",
     "Formation/Internship/Others/Comparaison Bare Metal & Code Projet.md",
@@ -234,7 +234,6 @@
     "Formation/Internship/Improvements",
     "Formation/Internship/Code",
     "Formation/Internship/Chats",
-    "Formation/Recherche scientifique.md",
     "Formation/Management",
     "Formation/Internship",
     "Formation",
