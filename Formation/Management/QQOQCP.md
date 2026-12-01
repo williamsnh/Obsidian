@@ -56,7 +56,7 @@ D: Perso
 Cc (Copie Carbone): Perso possible
 Cci (Copie Carbone Invisible)
 
-Objet : 
+Ex= Objet : Portes Ouvertes CPE xx/xx/xxxx Lieu 
 
 
 
@@ -66,3 +66,5 @@ Paraverbal (10%) : ton (sentiment), intonation (émotion)
 Non verbal (80%)
 
 Dès qu'il y a qqch qui sort du contexte pro et non en ta faveur : transférer mail pro au mail perso
+
+JE NE 
