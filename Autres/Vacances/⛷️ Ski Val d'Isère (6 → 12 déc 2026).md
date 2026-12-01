@@ -1,0 +1,43 @@
+## 🚆 Vue d'ensemble
+- **Aller** : Lyon Part-Dieu → Bourg-Saint-Maurice (dim 6 déc), arrivée **15h45**
+![[Pasted image 20261017233706.png]]
+
+- **Aller-Retour** : navette S82 Bourg-Saint-Maurice → Val d'Isère (dim 6 déc), arrêt **gare routière de La Daille** (~45 min–1h)
+![[Pasted image 20261017234055.png]]
+
+- **Retour** : Bourg-Saint-Maurice → Lyon (sam 12 déc)
+![[Pasted image 20261017234528.png]]
+
+---
+
+## 🏔️ Val d'Isère Hébergement
+- Voir 18-25 programme ou réduction CSE hébergement
+
+![[Pasted image 20261018000207.png]]
+---
+
+## 🗓️ Itinéraire
+
+| Date        | Programme                                                              |
+| ----------- | ---------------------------------------------------------------------- |
+| Dim 6 déc   | 🚆 Lyon → Bourg (arrivée 15h45), 🚌 navette → La Daille, installation   |
+| Lun 7 → ven 11 déc | ⛷️ Ski (Val d'Isère + Tignes)                                   |
+| Sam 12 déc  | 🚌 Navette → Bourg, 🚆 retour Lyon (partir assez tôt, peu de trains)    |
+
+---
+## 💶 Budget (à remplir)
+
+| Poste                     | Estimation | Réel |
+| ------------------------- | ---------- | ---- |
+| Train Lyon ↔ Bourg        |            |      |
+| Navette S82 (aller-retour)|            |      |
+| Hébergement (6 nuits)     |            |      |
+| Forfait Espace Killy (×2) |            |      |
+| Location matériel (×2)    |            |      |
+| Repas / sorties           |            |      |
+| **Total**                 |            |      |
+
+---
+
+- Plan B transport : BlaBlaCar
+- Dates d'ouverture prévisionnelles, selon l'enneigement
