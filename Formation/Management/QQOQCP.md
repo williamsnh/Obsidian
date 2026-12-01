@@ -41,7 +41,7 @@ Empathie cognitive : comprendre les actes
 Maltraitance : exploiter, frapper, tuer, menaces, mettre sous pression
 Abandon : ignorer, rejet, écarter
 Humiliation : rabaisser
-Culpabilisation : rendre l'autre entièrement resp
+Culpabilisation : rendre l'autre entièrement responsable
 
 Phrases à ressortir au lieu d'utiliser la violence : t'es fier ? (lui faire voir sa bêtise)
 
