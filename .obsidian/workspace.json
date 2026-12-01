@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Formation/Management/QQOQCP.md",
+                "file": "Formation/Management/Exam.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "QQOQCP"
+              "title": "Exam"
             }
           }
         ]
@@ -203,6 +203,8 @@
   },
   "active": "3509bea8bee3c824",
   "lastOpenFiles": [
+    "Formation/Management/QQOQCP.md",
+    "Formation/Management/Exam.md",
     "Sans titre.canvas",
     "README.md",
     "Formation/Internship/QUOD/TODO.md",
@@ -227,7 +229,6 @@
     "Formation/Internship/Chats/Chat 3.md",
     "Formation/Internship/Chats/Chat 2.md",
     "Formation/Internship/Chats/CHAT LAN9252 v2.md",
-    "Formation/Management/QQOQCP.md",
     "Formation/Internship/QUOD",
     "Formation/Internship/Others",
     "Formation/Internship/Improvements",
