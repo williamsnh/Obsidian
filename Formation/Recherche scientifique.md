@@ -10,3 +10,6 @@ Outils recommandés
 
 Bibliographie automatisée
 - BibTeX
+  
+  
+Une solution pour sécuriser les déplacements d'un robot consiste à associer un modèle

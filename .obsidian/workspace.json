@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Formation/Management/QQOQCP.md",
+                "file": "Formation/Recherche scientifique.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "QQOQCP"
+              "title": "Recherche scientifique"
             }
           }
         ]
@@ -203,8 +203,8 @@
   },
   "active": "3509bea8bee3c824",
   "lastOpenFiles": [
-    "Formation/Management/Exam.md",
     "Formation/Management/QQOQCP.md",
+    "Formation/Management/Exam.md",
     "README.md",
     "Sans titre.canvas",
     "Bienvenue.md",
